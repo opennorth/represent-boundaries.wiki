@@ -3,13 +3,7 @@
 * Update `CHANGELOG.md`
 * Update version number in `setup.py` and in `loadshapefiles.py`
 * Commit the changes
-
-Test the build:
-
-```
-python setup.py develop
-python setup.py sdist
-```
+* `python setup.py develop sdist`
 
 Test the package (optional):
 
