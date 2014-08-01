@@ -6,8 +6,8 @@
 * Test the package: `python setup.py develop sdist`
 * Release the package: `python setup.py sdist upload`
 * Tag the release: `git tag 0.4.0`
-* Push changes: `git push`
-* Push tags: `git push --tags`
+* Push the changes: `git push`
+* Push the tags: `git push --tags`
 * Check [PyPi](https://pypi.python.org/pypi/represent-boundaries).
 
 Test the local package (optional):
