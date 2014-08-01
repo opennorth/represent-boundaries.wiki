@@ -3,9 +3,14 @@
 * Update `CHANGELOG.md`
 * Update version number in `setup.py` and in `loadshapefiles.py`
 * Commit the changes
-* `python setup.py develop sdist`
+* Test the package: `python setup.py develop sdist`
+* Release the package: `python setup.py sdist upload`
+* Tag the release: `git tag 0.4.0`
+* Push changes: `git push`
+* Push tags: `git push --tags`
+* Check [PyPi](https://pypi.python.org/pypi/represent-boundaries).
 
-Test the package (optional):
+Test the local package (optional):
 
 ```
 mktmpenv
@@ -16,22 +21,10 @@ python setup.py install
 deactivate
 ```
 
-Release the package:
-
-* `python setup.py sdist upload`
-
-Test the package (optional):
+Test the remote package (optional):
 
 ```
 mktmpenv
 pip install represent-boundaries
 deactivate
 ```
-
-Tag the release:
-
-* `git tag 0.4.0`
-* `git push`
-* `git push --tags`
-
-Check [PyPi](https://pypi.python.org/pypi/represent-boundaries).
