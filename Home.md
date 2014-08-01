@@ -8,7 +8,7 @@
 * Tag the release: `git tag 0.4.0`
 * Push the changes: `git push`
 * Push the tags: `git push --tags`
-* Check [PyPi](https://pypi.python.org/pypi/represent-boundaries).
+* Check [PyPi](https://pypi.python.org/pypi/represent-boundaries)
 
 Test the local package (optional):
 
