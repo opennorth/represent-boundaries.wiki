@@ -1,11 +1,12 @@
 ## Release process
 
+* Run `django-admin.py makemessages -l en` and `django-admin.py compilemessages` from the `boundaries` directory
 * Update `CHANGELOG.md`
 * Update version number in `setup.py` and in `loadshapefiles.py`
 * Commit the changes
 * Test the package: `python setup.py develop sdist`
 * Release the package: `python setup.py sdist upload`
-* Tag the release: `git tag 0.4.0`
+* Tag the release: `git tag x.x.x`
 * Push the changes: `git push`
 * Push the tags: `git push --tags`
 * Check [PyPi](https://pypi.python.org/pypi/represent-boundaries)
