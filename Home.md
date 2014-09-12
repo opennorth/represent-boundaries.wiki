@@ -16,8 +16,8 @@ Test the local package (optional):
 ```
 mktmpenv
 cd dist
-tar xzvf represent-boundaries-0.4.0.tar.gz
-cd my_project-0.4.0/
+tar xzvf represent-boundaries-*.tar.gz
+cd my_project-*/
 python setup.py install
 deactivate
 ```
