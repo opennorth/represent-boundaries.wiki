@@ -1,5 +1,6 @@
 ## Release process
 
+* Check that tests pass on [Travis](https://travis-ci.org/opennorth/represent-boundaries)
 * Run `django-admin.py makemessages -l en` and `django-admin.py compilemessages` from the `boundaries` directory
 * Update `CHANGELOG.md`
 * Update version number in `setup.py` and in `loadshapefiles.py`
