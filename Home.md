@@ -1,6 +1,6 @@
 ## Release process
 
-* Check that `~/.pypirc` is set up
+* Check that `~/.pypirc` is configured
 * Check that tests pass on [Travis](https://travis-ci.org/opennorth/represent-boundaries)
 * Run `django-admin.py makemessages -l en` and `django-admin.py compilemessages` from the `boundaries` directory
 * Update `CHANGELOG.md`
